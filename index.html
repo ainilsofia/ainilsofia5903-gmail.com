@@ -39,8 +39,8 @@ input,select{font:inherit;padding:10px;border-radius:12px;border:3px solid var(-
 
 <!-- 2 -->
 <section class="s" id="s2"><h2>🎯 OBJEKTIF PEMBELAJARAN</h2><p class="row">Pada akhir pembelajaran, murid dapat:</p>
-<div class="card">📖 1. Menyatakan maksud ibadah korban dan akikah.</div><div class="card">🎯 2. Menjelaskan dalil pensyariatan ibadah korban dan akikah.</div>
-<div class="card">⭐ 3. Menghuraikan hukum melaksanakan ibadah korban dan akikah.</div><div class="card">✏️ 4. Mengenal pasti binatang yang disyariatkan bagi ibadah korban dan akikah.</div>
+<div class="card">📖 1. Memahami maksud korban dan akikah dengan betul berdasarkan penerangan guru.</div><div class="card">🎯 2. Menjelaskan dalil pensyariatan ibadah korban dan akikah dengan tepat.</div>
+<div class="card">⭐ 3. Menghuraikan hukum melaksanakan ibadah korban dan akikah.</div><div class="card">✏️ 4. Menganalisis jenis-jenis haiwan yang disyariatkan untuk ibadah korban dan akikah dengan betul.</div>
 <div class="row"><button class="o" onclick="go('s1')">🏠 MENU UTAMA</button><button onclick="go('s3')">📚 MULA BELAJAR</button></div></section>
 
 <!-- 3 -->
@@ -85,12 +85,12 @@ input,select{font:inherit;padding:10px;border-radius:12px;border:3px solid var(-
 const SCRIPT_URL="https://script.google.com/macros/s/AKfycbwg2w8llMwl_eC37H4j-TY1Rxdu-ziM0VIxmGB7vbE5pQpQ4PJhpRiHVpsbaGrLCe7e/exec";
 const $=id=>document.getElementById(id);
 // ====== NOTA (semak dengan guru/rujukan muktamad sebelum digunakan) ======
-const N4=[["📖","MAKSUD KORBAN",["Sembelihan haiwan ternakan tertentu","Dilakukan dengan niat mendekatkan diri kepada Allah SWT"],"Korban ialah ibadah menyembelih haiwan ternakan yang tertentu mengikut syarak sebagai tanda ketaatan dan taqarrub kepada Allah SWT."],
+const N4=[["📖","MAKSUD KORBAN",["Sembelihan haiwan ternakan tertentu","Dilakukan dengan niat mendekatkan diri kepada Allah SWT"],"Korban ialah  menyembelih haiwan ternakan yang tertentu pada 10 Zulhijjah hingga akhir hari Tasyrik bertujuan mendekatkat diri kepada Allah SWT."],
 ["📜","DALIL KORBAN",["Surah Al-Kauthar, ayat 2","Maksud: Maka dirikanlah solat kerana Tuhanmu dan berkorbanlah"],'<div class="ar">فَصَلِّ لِرَبِّكَ وَانْحَرْ</div>Surah Al-Kauthar (108), ayat 2.<br>Maksud: Maka dirikanlah solat kerana Tuhanmu dan berkorbanlah.'],
 ["⭐","HUKUM KORBAN",["Sunat muakkad (sangat dituntut)","Bagi yang mampu – Mazhab Syafi’i"],"Menurut Mazhab Syafi’i, hukum korban ialah sunat muakkad bagi orang yang mampu."],
 ["🐐","BINATANG KORBAN",["Unta 🐪, lembu 🐄, kerbau 🐃","Kambing 🐐 dan biri-biri 🐑"],"Haiwan korban ialah unta, lembu (termasuk kerbau), kambing dan biri-biri. Haiwan mestilah cukup umur dan tiada kecacatan yang jelas."]];
-const N5=[["👶","MAKSUD AKIKAH",["Sembelihan sempena kelahiran anak","Tanda kesyukuran kepada Allah"],"Akikah ialah sembelihan haiwan ternakan sempena kelahiran seorang anak sebagai tanda kesyukuran kepada Allah SWT."],
-["📜","DALIL AKIKAH",["Hadis riwayat Abu Dawud &amp; al-Tirmidhi","Setiap anak tergadai dengan akikahnya"],'<div class="ar">كُلُّ غُلَامٍ مُرْتَهَنٌ بِعَقِيقَتِهِ تُذْبَحُ عَنْهُ يَوْمَ سَابِعِهِ وَيُحْلَقُ وَيُسَمَّى</div>Maksud: Setiap anak tergadai dengan akikahnya; disembelih untuknya pada hari ketujuh, dicukur rambutnya dan diberi nama.<br>Sumber: Abu Dawud, al-Tirmidhi (hadis sahih).<br><small>✏️ Guru: sila semak teks dan nombor hadis dengan rujukan anda.</small>'],
+const N5=[["👶","MAKSUD AKIKAH",["Sembelihan sempena kelahiran anak","Tanda kesyukuran kepada Allah"],"Akikah ialah  haiwan ternakan yang disembelih sempena kelahiran seorang anak sebagai tanda kesyukuran kepada Allah SWT."],
+["📜","DALIL AKIKAH",["Hadis riwayat al-Tirmidhi","Setiap anak tergadai dengan akikahnya"],'<div class="ar"> كُلُّ غُلَامٍ مُرْتَهَنٌ بِعَقِيقَتِهِ تُذْبَحُ عَنْهُ يَوْمَ سَابِعِهِ وَيُسَمَّى وَيُحْلَقُ رَأْسُهُ  </div>Maksud: Setiap anak tergadai dengan akikahnya; maka pada hari ketujuh disembelih haiwan, diberi nama dan dicukur rambutnya.<br>Sumber: al-Tirmidhi (hadis sahih).<br><small>✏️ Guru: sila semak teks dan nombor hadis dengan rujukan anda.</small>'],
 ["⭐","HUKUM AKIKAH",["Sunat muakkad","Mazhab Syafi’i"],"Menurut Mazhab Syafi’i, hukum akikah ialah sunat muakkad."],
 ["🐑","BINATANG AKIKAH",["Kambing 🐐 / biri-biri 🐑","Juga lembu 🐄 dan unta 🐪"],"Haiwan akikah ialah haiwan yang sah dijadikan korban: kambing, biri-biri, lembu dan unta, dengan syarat yang sama seperti haiwan korban."]];
 function notes(id,a){$(id).innerHTML=a.map(x=>`<div class="card" onclick="this.classList.toggle('open');beep('e')"><h3>${x[0]} ${x[1]}</h3><ul>${x[2].map(p=>`<li>${p}</li>`).join("")}</ul><div class="more">${x[3]}</div></div>`).join("")}
