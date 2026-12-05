@@ -103,12 +103,12 @@ body.pb{background:url(assets/PHOTO-2026-12-04-21-53-09_1a05ff.jpg) center/cover
 const SCRIPT_URL="";
 const $=id=>document.getElementById(id);
 // ====== NOTA (semak dengan guru/rujukan muktamad sebelum digunakan) ======
-const N4=[["📖","MAKSUD KORBAN",["Sembelihan haiwan ternakan tertentu","Dilakukan dengan niat mendekatkan diri kepada Allah SWT"],"Korban ialah ibadah menyembelih haiwan ternakan yang tertentu mengikut syarak sebagai tanda ketaatan dan taqarrub kepada Allah SWT."],
+const N4=[["📖","MAKSUD KORBAN",["Sembelihan haiwan ternakan tertentu","Dilakukan dengan niat mendekatkan diri kepada Allah SWT"],"Korban ialah ibadah menyembelih haiwan ternakan yang tertentu pada 10 Zulhijjah hingga akhir hari Tasyrik bertujuan mendekatkan diri kepada Allah SWT."],
 ["📜","DALIL KORBAN",["Surah Al-Kauthar, ayat 2","Maksud: Maka dirikanlah solat kerana Tuhanmu dan berkorbanlah"],'<div class="ar">فَصَلِّ لِرَبِّكَ وَانْحَرْ</div>Surah Al-Kauthar (108), ayat 2.<br>Maksud: Maka dirikanlah solat kerana Tuhanmu dan berkorbanlah.'],
-["⭐","HUKUM KORBAN",["Sunat muakkad (sangat dituntut)","Bagi yang mampu – Mazhab Syafi’i"],"Menurut Mazhab Syafi’i, hukum korban ialah sunat muakkad bagi orang yang mampu."],
+["⭐","HUKUM KORBAN",["Sunat muakkad (sangat dituntut)","Bagi yang mampu – Mazhab Syafi’i"],"Menurut Mazhab Syafi’i, hukum korban ialah sunat muakkad bagi orang yang mampu dan wajib jika bernazar."],
 ["🐐","BINATANG KORBAN",["Unta 🐪, lembu 🐄, kerbau 🐃","Kambing 🐐 dan biri-biri 🐑"],"Haiwan korban ialah unta, lembu (termasuk kerbau), kambing dan biri-biri. Haiwan mestilah cukup umur dan tiada kecacatan yang jelas.",P(["unta","Unta"],["lembu","Lembu"],["kerbau","Kerbau"],["kambing","Kambing"],["biri","Biri-biri"])]];
-const N5=[["👶","MAKSUD AKIKAH",["Sembelihan sempena kelahiran anak","Tanda kesyukuran kepada Allah"],"Akikah ialah sembelihan haiwan ternakan sempena kelahiran seorang anak sebagai tanda kesyukuran kepada Allah SWT."],
-["📜","DALIL AKIKAH",["Hadis riwayat Abu Dawud &amp; al-Tirmidhi","Setiap anak tergadai dengan akikahnya"],'<div class="ar">كُلُّ غُلَامٍ مُرْتَهَنٌ بِعَقِيقَتِهِ تُذْبَحُ عَنْهُ يَوْمَ سَابِعِهِ وَيُحْلَقُ وَيُسَمَّى</div>Maksud: Setiap anak tergadai dengan akikahnya; disembelih untuknya pada hari ketujuh, dicukur rambutnya dan diberi nama.<br>Sumber: Abu Dawud, al-Tirmidhi (hadis sahih).<br><small>✏️ Guru: sila semak teks dan nombor hadis dengan rujukan anda.</small>'],
+const N5=[["👶","MAKSUD AKIKAH",["Sembelihan sempena kelahiran anak","Tanda kesyukuran kepada Allah"],"Akikah ialah haiwan ternakan yang disembelih sempena kelahiran seorang anak sebagai tanda kesyukuran kepada Allah SWT."],
+["📜","DALIL AKIKAH",["Hadis riwayat al-Tirmidhi","Setiap anak tergadai dengan akikahnya"],'<div class="ar">كُلُّ غُلَامٍ مُرْتَهَنٌ بِعَقِيقَتِهِ تُذْبَحُ عَنْهُ يَوْمَ سَابِعِهِ وَيُسَمَّى وَيُحْلَقُ رَأْسُهُ  </div>Maksud: Setiap anak tergadai dengan akikahnya; maka pada hari ketujuh disembelih haiwan, diberi nama dan dicukur rambutnya.<br>Sumber: al-Tirmidhi (hadis sahih).<br><small>✏️ Guru: sila semak teks dan nombor hadis dengan rujukan anda.</small>'],
 ["⭐","HUKUM AKIKAH",["Sunat muakkad","Mazhab Syafi’i"],"Menurut Mazhab Syafi’i, hukum akikah ialah sunat muakkad."],
 ["🐑","BINATANG AKIKAH",["Kambing 🐐 / biri-biri 🐑","Juga lembu 🐄 dan unta 🐪"],"Haiwan akikah ialah haiwan yang sah dijadikan korban: kambing, biri-biri, lembu dan unta, dengan syarat yang sama seperti haiwan korban.",P(["kambing","Kambing"],["biri","Biri-biri"],["lembu","Lembu"],["unta","Unta"])]];
 function P(){return '<div class="row">'+[].map.call(arguments,n=>`<figure style="display:inline-block;margin:4px"><img class="sm" src="assets/${n[0]}.png" alt=""><figcaption style="font-size:.7em">${n[1]}</figcaption></figure>`).join("")+"</div>"}
@@ -127,7 +127,7 @@ const Q=[
 ["Apakah maksud akikah?",["Sembelihan sempena kelahiran anak","Sembelihan Hari Raya","Sedekah makanan sahaja","Kenduri kahwin"],0,"Akikah ialah sembelihan sempena kelahiran anak."],
 ["Akikah dilakukan sebagai tanda...",["Kebanggaan","Kesyukuran","Persaingan","Pembayaran hutang"],1,"Akikah ialah tanda syukur atas kurniaan anak."],
 ["Menurut hadis, setiap anak “tergadai” dengan...",["Hartanya","Namanya","Akikahnya","Rambutnya"],2,"Setiap anak tergadai dengan akikahnya."],
-["Hadis akikah diriwayatkan oleh...",["Abu Dawud dan al-Tirmidhi","Ibn Sina","Al-Ghazali","Ibn Khaldun"],0,"Hadis ini diriwayatkan oleh Abu Dawud dan al-Tirmidhi."],
+["Hadis akikah diriwayatkan oleh...",[" Al-Tirmidhi","Ibn Sina","Al-Ghazali","Ibn Khaldun"],0,"Hadis ini diriwayatkan oleh Abu Dawud dan al-Tirmidhi."],
 ["Hukum akikah menurut Mazhab Syafi’i ialah...",["Wajib","Sunat muakkad","Haram","Makruh"],1,"Akikah sunat muakkad."],
 ["Antara haiwan yang boleh dijadikan akikah ialah...",["Ayam","Itik","Kambing","Arnab"],2,"Kambing sah dijadikan akikah."],
 ["Syarat haiwan akikah sama seperti haiwan...",["Korban","Buruan","Peliharaan","Tunggangan"],0,"Haiwan akikah mengikut syarat haiwan korban."]];
